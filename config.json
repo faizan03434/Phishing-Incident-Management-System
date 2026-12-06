@@ -1,0 +1,35 @@
+{
+  "risk_weights": {
+    "url_structure":        25,
+    "credential_request":   25,
+    "urgency_threat_reward":15,
+    "sender_mismatch":      20,
+    "suspicious_attachment":15
+  },
+  "url_sub_weights": {
+    "ip_address":       4,
+    "no_https":         3,
+    "long_url":         2,
+    "excess_subdomains":2,
+    "suspicious_encoding":3,
+    "special_chars":    2,
+    "suspicious_keywords":3,
+    "url_shortener":    3,
+    "punycode":         3
+  },
+  "thresholds": {
+    "low_max":      24,
+    "moderate_max": 49,
+    "high_max":     74
+  },
+  "password_policy": {
+    "min_length": 8,
+    "require_digit": true,
+    "require_letter": true
+  },
+  "lockout": {
+    "max_attempts": 5,
+    "lockout_minutes": 5
+  },
+  "pbkdf2_iterations": 260000
+}

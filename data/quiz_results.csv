@@ -1,0 +1,2 @@
+result_id,username,attempt_type,timestamp,score,total,percentage,performance_level,scores_by_category
+f77cde4d23dc494cabfca75780c4e597,faizan,pre,2026-12-06T07:50:08.022670+00:00,7,24,29.17,Needs Improvement,"{""URL"": [3, 6], ""Sender"": [2, 5], ""Credential"": [2, 5], ""Urgency"": [0, 4], ""Attachment"": [0, 4]}"
